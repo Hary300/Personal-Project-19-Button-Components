@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+/* animation */
+@theme {
+  --animate-glowing: glow 5s linear infinite;
+  @keyframes glow {
+    0% {
+      background-position: 0 0;
+    }
+    50% {
+      background-position: 100% 0;
+    }
+    100% {
+      background-position: 0 0;
+    }
+  }
+}
+
+.btn {
+  @apply w-full rounded-full py-3 font-semibold cursor-pointer;
+}
+
+.rainbow-btn {
+  @apply /* before */
+    before:absolute before:-top-0.5 before:-left-0.5 before:size-[calc(100%+4px)] before:-z-20 before:rounded-full before:blur-xs before:bg-size-[600%] before:bg-linear-[45deg,#ff0000,#ff7f00,#ffff00,#00ff00,#0000ff,#4b0082,#8f00ff] before:opacity-0 hover:before:opacity-100 before:transition-opacity before:duration-300 hover:before:animate-glowing
+  
+  /* after */
+  after:absolute after:inset-0 after:rounded-full after:-z-10 after:bg-purple-600 after:transition-colors after:duration-300 hover:after:bg-gray-600;
+}
