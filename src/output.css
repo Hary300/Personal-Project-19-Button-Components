@@ -186,6 +186,9 @@
   .w-full {
     width: 100%;
   }
+  .max-w-200 {
+    max-width: calc(var(--spacing) * 200);
+  }
   .border-collapse {
     border-collapse: collapse;
   }
@@ -198,11 +201,17 @@
   .flex-col {
     flex-direction: column;
   }
+  .items-center {
+    align-items: center;
+  }
   .justify-center {
     justify-content: center;
   }
   .gap-4 {
     gap: calc(var(--spacing) * 4);
+  }
+  .gap-5 {
+    gap: calc(var(--spacing) * 5);
   }
   .gap-10 {
     gap: calc(var(--spacing) * 10);
