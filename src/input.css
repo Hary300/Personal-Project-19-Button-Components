@@ -20,7 +20,7 @@
   @apply w-full rounded-full py-3 font-semibold cursor-pointer;
 }
 
-.rainbow-btn {
+.rainbow-shadow-hover {
   @apply /* before */
     before:absolute before:-top-0.5 before:-left-0.5 before:size-[calc(100%+4px)] before:-z-20 before:rounded-full before:blur-xs before:bg-size-[600%] before:bg-linear-[45deg,#ff0000,#ff7f00,#ffff00,#00ff00,#0000ff,#4b0082,#8f00ff] before:opacity-0 hover:before:opacity-100 before:transition-opacity before:duration-300 hover:before:animate-glowing
   
